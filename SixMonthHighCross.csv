@@ -1,0 +1,1604 @@
+Ticker,6M_High,Last_Close,Crossed_6M_High
+SUIG,"Ticker
+SUIG    8.66
+dtype: float64","Ticker
+SUIG    6.93
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+SUIG    False
+dtype: bool"
+ITUB,"Ticker
+ITUB    7.18
+dtype: float64","Ticker
+ITUB    7.14
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+ITUB    False
+dtype: bool"
+PSKY,"Ticker
+PSKY    17.53
+dtype: float64","Ticker
+PSKY    14.7
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+PSKY    False
+dtype: bool"
+PINS,"Ticker
+PINS    39.93
+dtype: float64","Ticker
+PINS    36.63
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+PINS    False
+dtype: bool"
+LRCX,"Ticker
+LRCX    108.02
+dtype: float64","Ticker
+LRCX    100.15
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+LRCX    False
+dtype: bool"
+MLCO,"Ticker
+MLCO    10.08
+dtype: float64","Ticker
+MLCO    9.94
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+MLCO    False
+dtype: bool"
+TSCO,"Ticker
+TSCO    63.75
+dtype: float64","Ticker
+TSCO    61.76
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+TSCO    False
+dtype: bool"
+LUV,"Ticker
+LUV    37.96
+dtype: float64","Ticker
+LUV    32.9
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+LUV    False
+dtype: bool"
+BCS,"Ticker
+BCS    20.58
+dtype: float64","Ticker
+BCS    19.63
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+BCS    False
+dtype: bool"
+GLW,"Ticker
+GLW    69.01
+dtype: float64","Ticker
+GLW    67.03
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+GLW    False
+dtype: bool"
+COIN,"Ticker
+COIN    444.65
+dtype: float64","Ticker
+COIN    304.54
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+COIN    False
+dtype: bool"
+AAPL,"Ticker
+AAPL    240.78
+dtype: float64","Ticker
+AAPL    232.14
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+AAPL    False
+dtype: bool"
+VNET,"Ticker
+VNET    13.19
+dtype: float64","Ticker
+VNET    8.66
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+VNET    False
+dtype: bool"
+AAL,"Ticker
+AAL    14.23
+dtype: float64","Ticker
+AAL    13.37
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+AAL    False
+dtype: bool"
+INFY,"Ticker
+INFY    19.91
+dtype: float64","Ticker
+INFY    16.82
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+INFY    False
+dtype: bool"
+BIDU,"Ticker
+BIDU    105.19
+dtype: float64","Ticker
+BIDU    95.3
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+BIDU    False
+dtype: bool"
+SMCI,"Ticker
+SMCI    62.36
+dtype: float64","Ticker
+SMCI    41.54
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+SMCI    False
+dtype: bool"
+LUNR,"Ticker
+LUNR    14.2
+dtype: float64","Ticker
+LUNR    8.77
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+LUNR    False
+dtype: bool"
+LC,"Ticker
+LC    17.49
+dtype: float64","Ticker
+LC    17.18
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+LC    False
+dtype: bool"
+HBAN,"Ticker
+HBAN    17.92
+dtype: float64","Ticker
+HBAN    17.81
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+HBAN    False
+dtype: bool"
+CMG,"Ticker
+CMG    58.42
+dtype: float64","Ticker
+CMG    42.14
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+CMG    False
+dtype: bool"
+SQNS,"Ticker
+SQNS    5.83
+dtype: float64","Ticker
+SQNS    0.9
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+SQNS    False
+dtype: bool"
+ADT,"Ticker
+ADT    8.86
+dtype: float64","Ticker
+ADT    8.71
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+ADT    False
+dtype: bool"
+PDYN,"Ticker
+PDYN    13.0
+dtype: float64","Ticker
+PDYN    7.56
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+PDYN    False
+dtype: bool"
+BBAI,"Ticker
+BBAI    8.72
+dtype: float64","Ticker
+BBAI    5.07
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+BBAI    False
+dtype: bool"
+DKNG,"Ticker
+DKNG    48.67
+dtype: float64","Ticker
+DKNG    47.98
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+DKNG    False
+dtype: bool"
+MXL,"Ticker
+MXL    20.0
+dtype: float64","Ticker
+MXL    15.72
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+MXL    False
+dtype: bool"
+DTST,"Ticker
+DTST    5.44
+dtype: float64","Ticker
+DTST    4.55
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+DTST    False
+dtype: bool"
+SAND,"Ticker
+SAND    11.21
+dtype: float64","Ticker
+SAND    11.16
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+SAND    False
+dtype: bool"
+HOG,"Ticker
+HOG    29.34
+dtype: float64","Ticker
+HOG    29.12
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+HOG    False
+dtype: bool"
+UEC,"Ticker
+UEC    11.29
+dtype: float64","Ticker
+UEC    10.69
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+UEC    False
+dtype: bool"
+GRAB,"Ticker
+GRAB    5.52
+dtype: float64","Ticker
+GRAB    4.99
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+GRAB    False
+dtype: bool"
+BTCS,"Ticker
+BTCS    8.49
+dtype: float64","Ticker
+BTCS    4.18
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+BTCS    False
+dtype: bool"
+BSX,"Ticker
+BSX    108.94
+dtype: float64","Ticker
+BSX    105.5
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+BSX    False
+dtype: bool"
+JHX,"Ticker
+JHX    32.69
+dtype: float64","Ticker
+JHX    20.13
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+JHX    False
+dtype: bool"
+RF,"Ticker
+RF    27.58
+dtype: float64","Ticker
+RF    27.39
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+RF    False
+dtype: bool"
+ABVX,"Ticker
+ABVX    82.13
+dtype: float64","Ticker
+ABVX    81.03
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+ABVX    False
+dtype: bool"
+INFA,"Ticker
+INFA    24.96
+dtype: float64","Ticker
+INFA    24.93
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+INFA    False
+dtype: bool"
+OWL,"Ticker
+OWL    21.39
+dtype: float64","Ticker
+OWL    18.52
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+OWL    False
+dtype: bool"
+MRVL,"Ticker
+MRVL    90.56
+dtype: float64","Ticker
+MRVL    62.87
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+MRVL    False
+dtype: bool"
+RBLX,"Ticker
+RBLX    150.59
+dtype: float64","Ticker
+RBLX    124.59
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+RBLX    False
+dtype: bool"
+QS,"Ticker
+QS    15.03
+dtype: float64","Ticker
+QS    7.93
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+QS    False
+dtype: bool"
+AMZN,"Ticker
+AMZN    236.53
+dtype: float64","Ticker
+AMZN    229.0
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+AMZN    False
+dtype: bool"
+HUT,"Ticker
+HUT    27.4
+dtype: float64","Ticker
+HUT    26.73
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+HUT    False
+dtype: bool"
+VRNA,"Ticker
+VRNA    105.98
+dtype: float64","Ticker
+VRNA    105.91
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+VRNA    False
+dtype: bool"
+ENVX,"Ticker
+ENVX    16.49
+dtype: float64","Ticker
+ENVX    9.62
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+ENVX    False
+dtype: bool"
+CLRO,"Ticker
+CLRO    15.42
+dtype: float64","Ticker
+CLRO    4.03
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+CLRO    False
+dtype: bool"
+TOST,"Ticker
+TOST    49.66
+dtype: float64","Ticker
+TOST    45.1
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+TOST    False
+dtype: bool"
+DPRO,"Ticker
+DPRO    7.3
+dtype: float64","Ticker
+DPRO    4.87
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+DPRO    False
+dtype: bool"
+XYZ,"Ticker
+XYZ    82.5
+dtype: float64","Ticker
+XYZ    79.64
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+XYZ    False
+dtype: bool"
+AMPX,"Ticker
+AMPX    9.66
+dtype: float64","Ticker
+AMPX    7.09
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+AMPX    False
+dtype: bool"
+CLSK,"Ticker
+CLSK    13.66
+dtype: float64","Ticker
+CLSK    9.47
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+CLSK    False
+dtype: bool"
+ABCL,"Ticker
+ABCL    5.82
+dtype: float64","Ticker
+ABCL    4.18
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+ABCL    False
+dtype: bool"
+LEVI,"Ticker
+LEVI    22.61
+dtype: float64","Ticker
+LEVI    22.37
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+LEVI    False
+dtype: bool"
+RGTI,"Ticker
+RGTI    18.16
+dtype: float64","Ticker
+RGTI    16.23
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+RGTI    False
+dtype: bool"
+MDT,"Ticker
+MDT    94.71
+dtype: float64","Ticker
+MDT    92.81
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+MDT    False
+dtype: bool"
+SOUN,"Ticker
+SOUN    17.08
+dtype: float64","Ticker
+SOUN    13.02
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+SOUN    False
+dtype: bool"
+AMD,"Ticker
+AMD    186.65
+dtype: float64","Ticker
+AMD    162.63
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+AMD    False
+dtype: bool"
+SOFI,"Ticker
+SOFI    26.6
+dtype: float64","Ticker
+SOFI    25.54
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+SOFI    False
+dtype: bool"
+CELC,"Ticker
+CELC    55.44
+dtype: float64","Ticker
+CELC    51.23
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+CELC    False
+dtype: bool"
+SBSW,"Ticker
+SBSW    9.85
+dtype: float64","Ticker
+SBSW    7.57
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+SBSW    False
+dtype: bool"
+AG,"Ticker
+AG    9.48
+dtype: float64","Ticker
+AG    9.14
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+AG    False
+dtype: bool"
+DDOG,"Ticker
+DDOG    157.38
+dtype: float64","Ticker
+DDOG    136.68
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+DDOG    False
+dtype: bool"
+TFC,"Ticker
+TFC    47.14
+dtype: float64","Ticker
+TFC    46.82
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+TFC    False
+dtype: bool"
+SNAP,"Ticker
+SNAP    10.41
+dtype: float64","Ticker
+SNAP    7.14
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+SNAP    False
+dtype: bool"
+CVE,"Ticker
+CVE    17.06
+dtype: float64","Ticker
+CVE    16.61
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+CVE    False
+dtype: bool"
+ZIMV,"Ticker
+ZIMV    19.0
+dtype: float64","Ticker
+ZIMV    18.88
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+ZIMV    False
+dtype: bool"
+NKE,"Ticker
+NKE    80.17
+dtype: float64","Ticker
+NKE    77.37
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+NKE    False
+dtype: bool"
+NVTS,"Ticker
+NVTS    9.48
+dtype: float64","Ticker
+NVTS    5.86
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+NVTS    False
+dtype: bool"
+JOBY,"Ticker
+JOBY    20.95
+dtype: float64","Ticker
+JOBY    14.15
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+JOBY    False
+dtype: bool"
+TRIP,"Ticker
+TRIP    19.26
+dtype: float64","Ticker
+TRIP    17.42
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+TRIP    False
+dtype: bool"
+IPG,"Ticker
+IPG    29.21
+dtype: float64","Ticker
+IPG    26.84
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+IPG    False
+dtype: bool"
+GTLS,"Ticker
+GTLS    199.54
+dtype: float64","Ticker
+GTLS    199.36
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+GTLS    False
+dtype: bool"
+MGRM,"Ticker
+MGRM    6.02
+dtype: float64","Ticker
+MGRM    5.8
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+MGRM    False
+dtype: bool"
+CIFR,"Ticker
+CIFR    8.71
+dtype: float64","Ticker
+CIFR    7.64
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+CIFR    False
+dtype: bool"
+YMM,"Ticker
+YMM    13.73
+dtype: float64","Ticker
+YMM    13.05
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+YMM    False
+dtype: bool"
+PYPL,"Ticker
+PYPL    79.5
+dtype: float64","Ticker
+PYPL    70.19
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+PYPL    False
+dtype: bool"
+MEIP,"Ticker
+MEIP    9.0
+dtype: float64","Ticker
+MEIP    4.86
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+MEIP    False
+dtype: bool"
+PROK,"Ticker
+PROK    7.13
+dtype: float64","Ticker
+PROK    2.36
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+PROK    False
+dtype: bool"
+HOOD,"Ticker
+HOOD    117.7
+dtype: float64","Ticker
+HOOD    104.03
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+HOOD    False
+dtype: bool"
+ANET,"Ticker
+ANET    141.99
+dtype: float64","Ticker
+ANET    136.55
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+ANET    False
+dtype: bool"
+KSS,"Ticker
+KSS    21.39
+dtype: float64","Ticker
+KSS    15.06
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+KSS    False
+dtype: bool"
+QBTS,"Ticker
+QBTS    20.56
+dtype: float64","Ticker
+QBTS    15.62
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+QBTS    False
+dtype: bool"
+PL,"Ticker
+PL    7.72
+dtype: float64","Ticker
+PL    7.09
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+PL    False
+dtype: bool"
+RIOT,"Ticker
+RIOT    15.34
+dtype: float64","Ticker
+RIOT    13.76
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+RIOT    False
+dtype: bool"
+DIDIY,"Ticker
+DIDIY    6.35
+dtype: float64","Ticker
+DIDIY    5.85
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+DIDIY    False
+dtype: bool"
+BTCM,"Ticker
+BTCM    8.07
+dtype: float64","Ticker
+BTCM    2.81
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+BTCM    False
+dtype: bool"
+CORZ,"Ticker
+CORZ    18.21
+dtype: float64","Ticker
+CORZ    14.35
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+CORZ    False
+dtype: bool"
+EXK,"Ticker
+EXK    6.29
+dtype: float64","Ticker
+EXK    6.24
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+EXK    False
+dtype: bool"
+ALAB,"Ticker
+ALAB    199.47
+dtype: float64","Ticker
+ALAB    182.2
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+ALAB    False
+dtype: bool"
+TMC,"Ticker
+TMC    8.63
+dtype: float64","Ticker
+TMC    5.36
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+TMC    False
+dtype: bool"
+GOOG,"Ticker
+GOOG    215.34
+dtype: float64","Ticker
+GOOG    213.53
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+GOOG    False
+dtype: bool"
+IBKR,"Ticker
+IBKR    67.98
+dtype: float64","Ticker
+IBKR    62.24
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+IBKR    False
+dtype: bool"
+M,"Ticker
+M    14.02
+dtype: float64","Ticker
+M    13.23
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+M    False
+dtype: bool"
+BTI,"Ticker
+BTI    59.29
+dtype: float64","Ticker
+BTI    56.89
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+BTI    False
+dtype: bool"
+WULF,"Ticker
+WULF    10.71
+dtype: float64","Ticker
+WULF    9.45
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+WULF    False
+dtype: bool"
+VRT,"Ticker
+VRT    153.5
+dtype: float64","Ticker
+VRT    127.55
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+VRT    False
+dtype: bool"
+KLG,"Ticker
+KLG    23.39
+dtype: float64","Ticker
+KLG    22.92
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+KLG    False
+dtype: bool"
+O,"Ticker
+O    60.17
+dtype: float64","Ticker
+O    58.76
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+O    False
+dtype: bool"
+ASPI,"Ticker
+ASPI    11.68
+dtype: float64","Ticker
+ASPI    9.28
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+ASPI    False
+dtype: bool"
+NDRA,"Ticker
+NDRA    11.96
+dtype: float64","Ticker
+NDRA    4.09
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+NDRA    False
+dtype: bool"
+KGC,"Ticker
+KGC    20.97
+dtype: float64","Ticker
+KGC    20.9
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+KGC    False
+dtype: bool"
+NVAX,"Ticker
+NVAX    10.64
+dtype: float64","Ticker
+NVAX    7.47
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+NVAX    False
+dtype: bool"
+CFG,"Ticker
+CFG    52.53
+dtype: float64","Ticker
+CFG    52.28
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+CFG    False
+dtype: bool"
+FAST,"Ticker
+FAST    50.63
+dtype: float64","Ticker
+FAST    49.66
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+FAST    False
+dtype: bool"
+VBTX,"Ticker
+VBTX    34.56
+dtype: float64","Ticker
+VBTX    34.35
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+VBTX    False
+dtype: bool"
+USB,"Ticker
+USB    49.06
+dtype: float64","Ticker
+USB    48.83
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+USB    False
+dtype: bool"
+HBM,"Ticker
+HBM    12.1
+dtype: float64","Ticker
+HBM    12.0
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+HBM    False
+dtype: bool"
+FLS,"Ticker
+FLS    59.25
+dtype: float64","Ticker
+FLS    53.66
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+FLS    False
+dtype: bool"
+MRNA,"Ticker
+MRNA    38.12
+dtype: float64","Ticker
+MRNA    24.09
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+MRNA    False
+dtype: bool"
+BGLC,"Ticker
+BGLC    15.6
+dtype: float64","Ticker
+BGLC    5.68
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+BGLC    False
+dtype: bool"
+PLTR,"Ticker
+PLTR    190.0
+dtype: float64","Ticker
+PLTR    156.71
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+PLTR    False
+dtype: bool"
+GOOGL,"Ticker
+GOOGL    214.65
+dtype: float64","Ticker
+GOOGL    212.91
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+GOOGL    False
+dtype: bool"
+CRSP,"Ticker
+CRSP    71.13
+dtype: float64","Ticker
+CRSP    51.83
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+CRSP    False
+dtype: bool"
+MP,"Ticker
+MP    82.5
+dtype: float64","Ticker
+MP    71.14
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+MP    False
+dtype: bool"
+ETHM,"Ticker
+ETHM    15.24
+dtype: float64","Ticker
+ETHM    10.88
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+ETHM    False
+dtype: bool"
+BTU,"Ticker
+BTU    18.76
+dtype: float64","Ticker
+BTU    17.4
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+BTU    False
+dtype: bool"
+NU,"Ticker
+NU    15.11
+dtype: float64","Ticker
+NU    14.8
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+NU    False
+dtype: bool"
+MSFT,"Ticker
+MSFT    554.54
+dtype: float64","Ticker
+MSFT    506.69
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+MSFT    False
+dtype: bool"
+LVS,"Ticker
+LVS    58.05
+dtype: float64","Ticker
+LVS    57.63
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+LVS    False
+dtype: bool"
+GNW,"Ticker
+GNW    8.74
+dtype: float64","Ticker
+GNW    8.57
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+GNW    False
+dtype: bool"
+VALE,"Ticker
+VALE    10.42
+dtype: float64","Ticker
+VALE    10.28
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+VALE    False
+dtype: bool"
+DELL,"Ticker
+DELL    142.11
+dtype: float64","Ticker
+DELL    122.15
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+DELL    False
+dtype: bool"
+FHN,"Ticker
+FHN    23.0
+dtype: float64","Ticker
+FHN    22.6
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+FHN    False
+dtype: bool"
+CIO,"Ticker
+CIO    6.99
+dtype: float64","Ticker
+CIO    6.93
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+CIO    False
+dtype: bool"
+SONN,"Ticker
+SONN    19.3
+dtype: float64","Ticker
+SONN    3.25
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+SONN    False
+dtype: bool"
+ASTS,"Ticker
+ASTS    60.95
+dtype: float64","Ticker
+ASTS    48.94
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+ASTS    False
+dtype: bool"
+CLS,"Ticker
+CLS    218.8
+dtype: float64","Ticker
+CLS    194.75
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+CLS    False
+dtype: bool"
+VTRS,"Ticker
+VTRS    10.82
+dtype: float64","Ticker
+VTRS    10.55
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+VTRS    False
+dtype: bool"
+INFO,"Ticker
+INFO    23.16
+dtype: float64","Ticker
+INFO    22.98
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+INFO    False
+dtype: bool"
+AGNC,"Ticker
+AGNC    9.8
+dtype: float64","Ticker
+AGNC    9.76
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+AGNC    False
+dtype: bool"
+XRX,"Ticker
+XRX    6.8
+dtype: float64","Ticker
+XRX    3.98
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+XRX    False
+dtype: bool"
+ULTY,"Ticker
+ULTY    5.84
+dtype: float64","Ticker
+ULTY    5.67
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+ULTY    False
+dtype: bool"
+SAN,"Ticker
+SAN    9.82
+dtype: float64","Ticker
+SAN    9.53
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+SAN    False
+dtype: bool"
+HPE,"Ticker
+HPE    23.31
+dtype: float64","Ticker
+HPE    22.57
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+HPE    False
+dtype: bool"
+CYBR,"Ticker
+CYBR    457.07
+dtype: float64","Ticker
+CYBR    453.26
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+CYBR    False
+dtype: bool"
+MSTU,"Ticker
+MSTU    10.76
+dtype: float64","Ticker
+MSTU    5.26
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+MSTU    False
+dtype: bool"
+AVGO,"Ticker
+AVGO    317.35
+dtype: float64","Ticker
+AVGO    297.39
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+AVGO    False
+dtype: bool"
+MCHP,"Ticker
+MCHP    76.67
+dtype: float64","Ticker
+MCHP    65.0
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+MCHP    False
+dtype: bool"
+IEQ,"Ticker
+IEQ    27.86
+dtype: float64","Ticker
+IEQ    27.32
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+IEQ    False
+dtype: bool"
+CVX,"Ticker
+CVX    165.09
+dtype: float64","Ticker
+CVX    160.6
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+CVX    False
+dtype: bool"
+LW,"Ticker
+LW    60.62
+dtype: float64","Ticker
+LW    57.53
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+LW    False
+dtype: bool"
+OKLO,"Ticker
+OKLO    85.35
+dtype: float64","Ticker
+OKLO    73.64
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+OKLO    False
+dtype: bool"
+HIMS,"Ticker
+HIMS    70.43
+dtype: float64","Ticker
+HIMS    42.35
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+HIMS    False
+dtype: bool"
+C,"Ticker
+C    97.49
+dtype: float64","Ticker
+C    96.57
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+C    False
+dtype: bool"
+YHC,"Ticker
+YHC    98.0
+dtype: float64","Ticker
+YHC    0.87
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+YHC    False
+dtype: bool"
+KEY,"Ticker
+KEY    19.5
+dtype: float64","Ticker
+KEY    19.36
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+KEY    False
+dtype: bool"
+COGT,"Ticker
+COGT    12.97
+dtype: float64","Ticker
+COGT    12.08
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+COGT    False
+dtype: bool"
+GLXY,"Ticker
+GLXY    33.17
+dtype: float64","Ticker
+GLXY    23.49
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+GLXY    False
+dtype: bool"
+TTD,"Ticker
+TTD    91.45
+dtype: float64","Ticker
+TTD    54.66
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+TTD    False
+dtype: bool"
+SHOP,"Ticker
+SHOP    156.85
+dtype: float64","Ticker
+SHOP    141.28
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+SHOP    False
+dtype: bool"
+DAL,"Ticker
+DAL    62.53
+dtype: float64","Ticker
+DAL    61.78
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+DAL    False
+dtype: bool"
+NVDA,"Ticker
+NVDA    184.48
+dtype: float64","Ticker
+NVDA    174.18
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+NVDA    False
+dtype: bool"
+CLF,"Ticker
+CLF    11.96
+dtype: float64","Ticker
+CLF    10.75
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+CLF    False
+dtype: bool"
+WDC,"Ticker
+WDC    82.32
+dtype: float64","Ticker
+WDC    80.34
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+WDC    False
+dtype: bool"
+MSTR,"Ticker
+MSTR    457.22
+dtype: float64","Ticker
+MSTR    334.41
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+MSTR    False
+dtype: bool"
+VOD,"Ticker
+VOD    12.06
+dtype: float64","Ticker
+VOD    11.96
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+VOD    False
+dtype: bool"
+CNH,"Ticker
+CNH    14.27
+dtype: float64","Ticker
+CNH    11.45
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+CNH    False
+dtype: bool"
+ON,"Ticker
+ON    63.63
+dtype: float64","Ticker
+ON    49.59
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+ON    False
+dtype: bool"
+WBD,"Ticker
+WBD    13.87
+dtype: float64","Ticker
+WBD    11.64
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+WBD    False
+dtype: bool"
+BE,"Ticker
+BE    55.07
+dtype: float64","Ticker
+BE    52.94
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+BE    False
+dtype: bool"
+LNZA,"Ticker
+LNZA    79.5
+dtype: float64","Ticker
+LNZA    21.16
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+LNZA    False
+dtype: bool"
+IVZ,"Ticker
+IVZ    22.25
+dtype: float64","Ticker
+IVZ    21.89
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+IVZ    False
+dtype: bool"
+UUUU,"Ticker
+UUUU    13.34
+dtype: float64","Ticker
+UUUU    11.56
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+UUUU    False
+dtype: bool"
+RXRX,"Ticker
+RXRX    7.15
+dtype: float64","Ticker
+RXRX    4.7
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+RXRX    False
+dtype: bool"
+CDE,"Ticker
+CDE    13.18
+dtype: float64","Ticker
+CDE    13.15
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+CDE    False
+dtype: bool"
+B,"Ticker
+B    26.83
+dtype: float64","Ticker
+B    26.63
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+B    False
+dtype: bool"
+INTC,"Ticker
+INTC    26.53
+dtype: float64","Ticker
+INTC    24.35
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+INTC    False
+dtype: bool"
+RKLB,"Ticker
+RKLB    53.44
+dtype: float64","Ticker
+RKLB    48.6
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+RKLB    False
+dtype: bool"
+WNS,"Ticker
+WNS    75.58
+dtype: float64","Ticker
+WNS    75.45
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+WNS    False
+dtype: bool"
+ZEPP,"Ticker
+ZEPP    45.45
+dtype: float64","Ticker
+ZEPP    45.0
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+ZEPP    False
+dtype: bool"
+UMAC,"Ticker
+UMAC    13.38
+dtype: float64","Ticker
+UMAC    9.6
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+UMAC    False
+dtype: bool"
+UAA,"Ticker
+UAA    7.57
+dtype: float64","Ticker
+UAA    5.0
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+UAA    False
+dtype: bool"
+ATYR,"Ticker
+ATYR    7.29
+dtype: float64","Ticker
+ATYR    5.38
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+ATYR    False
+dtype: bool"
+MO,"Ticker
+MO    68.6
+dtype: float64","Ticker
+MO    67.21
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+MO    False
+dtype: bool"
+BKR,"Ticker
+BKR    46.47
+dtype: float64","Ticker
+BKR    45.4
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+BKR    False
+dtype: bool"
+RKT,"Ticker
+RKT    19.67
+dtype: float64","Ticker
+RKT    17.77
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+RKT    False
+dtype: bool"
+AZN,"Ticker
+AZN    81.56
+dtype: float64","Ticker
+AZN    79.9
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+AZN    False
+dtype: bool"
+TER,"Ticker
+TER    120.19
+dtype: float64","Ticker
+TER    118.24
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+TER    False
+dtype: bool"
+TSM,"Ticker
+TSM    248.28
+dtype: float64","Ticker
+TSM    230.87
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+TSM    False
+dtype: bool"
+NEM,"Ticker
+NEM    74.52
+dtype: float64","Ticker
+NEM    74.4
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+NEM    False
+dtype: bool"
+BMNR,"Ticker
+BMNR    161.0
+dtype: float64","Ticker
+BMNR    43.62
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+BMNR    False
+dtype: bool"
+CSX,"Ticker
+CSX    37.1
+dtype: float64","Ticker
+CSX    32.51
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+CSX    False
+dtype: bool"
+MDLZ,"Ticker
+MDLZ    71.15
+dtype: float64","Ticker
+MDLZ    61.44
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+MDLZ    False
+dtype: bool"
+VLY,"Ticker
+VLY    10.59
+dtype: float64","Ticker
+VLY    10.46
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+VLY    False
+dtype: bool"
+FCX,"Ticker
+FCX    48.96
+dtype: float64","Ticker
+FCX    44.4
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+FCX    False
+dtype: bool"
+AMCR,"Ticker
+AMCR    10.3
+dtype: float64","Ticker
+AMCR    8.63
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+AMCR    False
+dtype: bool"
+PFE,"Ticker
+PFE    26.28
+dtype: float64","Ticker
+PFE    24.76
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+PFE    False
+dtype: bool"
+NIO,"Ticker
+NIO    6.83
+dtype: float64","Ticker
+NIO    6.38
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+NIO    False
+dtype: bool"
+IREN,"Ticker
+IREN    29.5
+dtype: float64","Ticker
+IREN    26.48
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+IREN    False
+dtype: bool"
+DHI,"Ticker
+DHI    171.7
+dtype: float64","Ticker
+DHI    169.48
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+DHI    False
+dtype: bool"
+CX,"Ticker
+CX    9.19
+dtype: float64","Ticker
+CX    9.09
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+CX    False
+dtype: bool"
+STM,"Ticker
+STM    33.47
+dtype: float64","Ticker
+STM    26.99
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+STM    False
+dtype: bool"
+AES,"Ticker
+AES    13.81
+dtype: float64","Ticker
+AES    13.54
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+AES    False
+dtype: bool"
+GE,"Ticker
+GE    281.5
+dtype: float64","Ticker
+GE    275.2
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+GE    False
+dtype: bool"
+SMR,"Ticker
+SMR    53.5
+dtype: float64","Ticker
+SMR    34.65
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+SMR    False
+dtype: bool"
+SQFT,"Ticker
+SQFT    23.0
+dtype: float64","Ticker
+SQFT    5.01
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+SQFT    False
+dtype: bool"
+BAC,"Ticker
+BAC    50.92
+dtype: float64","Ticker
+BAC    50.74
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+BAC    False
+dtype: bool"
+CLDI,"Ticker
+CLDI    19.2
+dtype: float64","Ticker
+CLDI    1.65
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+CLDI    False
+dtype: bool"
+KALV,"Ticker
+KALV    16.32
+dtype: float64","Ticker
+KALV    13.46
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+KALV    False
+dtype: bool"
+COUR,"Ticker
+COUR    13.56
+dtype: float64","Ticker
+COUR    11.5
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+COUR    False
+dtype: bool"
+EMPD,"Ticker
+EMPD    44.09
+dtype: float64","Ticker
+EMPD    7.05
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+EMPD    False
+dtype: bool"
+BP,"Ticker
+BP    35.42
+dtype: float64","Ticker
+BP    35.23
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+BP    False
+dtype: bool"
+SRFM,"Ticker
+SRFM    9.91
+dtype: float64","Ticker
+SRFM    4.34
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+SRFM    False
+dtype: bool"
+RDDT,"Ticker
+RDDT    253.14
+dtype: float64","Ticker
+RDDT    225.08
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+RDDT    False
+dtype: bool"
+EW,"Ticker
+EW    83.0
+dtype: float64","Ticker
+EW    81.34
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+EW    False
+dtype: bool"
+EVOK,"Ticker
+EVOK    9.88
+dtype: float64","Ticker
+EVOK    5.45
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+EVOK    False
+dtype: bool"
+SUGP,"Ticker
+SUGP    18.4
+dtype: float64","Ticker
+SUGP    6.3
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+SUGP    False
+dtype: bool"
+ORCL,"Ticker
+ORCL    260.87
+dtype: float64","Ticker
+ORCL    226.13
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+ORCL    False
+dtype: bool"
+SCHW,"Ticker
+SCHW    99.42
+dtype: float64","Ticker
+SCHW    95.84
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+SCHW    False
+dtype: bool"
+U,"Ticker
+U    41.41
+dtype: float64","Ticker
+U    39.41
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+U    False
+dtype: bool"
+UAL,"Ticker
+UAL    106.28
+dtype: float64","Ticker
+UAL    105.0
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+UAL    False
+dtype: bool"
+F,"Ticker
+F    11.99
+dtype: float64","Ticker
+F    11.77
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+F    False
+dtype: bool"
+NGD,"Ticker
+NGD    5.92
+dtype: float64","Ticker
+NGD    5.9
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+NGD    False
+dtype: bool"
+CCL,"Ticker
+CCL    32.77
+dtype: float64","Ticker
+CCL    31.89
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+CCL    False
+dtype: bool"
+WFC,"Ticker
+WFC    84.33
+dtype: float64","Ticker
+WFC    82.18
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+WFC    False
+dtype: bool"
+BA,"Ticker
+BA    242.69
+dtype: float64","Ticker
+BA    234.68
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+BA    False
+dtype: bool"
+UBER,"Ticker
+UBER    97.71
+dtype: float64","Ticker
+UBER    93.75
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+UBER    False
+dtype: bool"
+RCAT,"Ticker
+RCAT    12.77
+dtype: float64","Ticker
+RCAT    8.94
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+RCAT    False
+dtype: bool"
+MARA,"Ticker
+MARA    21.5
+dtype: float64","Ticker
+MARA    15.98
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+MARA    False
+dtype: bool"
+NCLH,"Ticker
+NCLH    27.1
+dtype: float64","Ticker
+NCLH    24.84
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+NCLH    False
+dtype: bool"
+BNC,"Ticker
+BNC    82.88
+dtype: float64","Ticker
+BNC    21.02
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+BNC    False
+dtype: bool"
+FNB,"Ticker
+FNB    16.92
+dtype: float64","Ticker
+FNB    16.69
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+FNB    False
+dtype: bool"
+JNJ,"Ticker
+JNJ    179.84
+dtype: float64","Ticker
+JNJ    177.17
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+JNJ    False
+dtype: bool"
+NEE,"Ticker
+NEE    77.86
+dtype: float64","Ticker
+NEE    72.05
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+NEE    False
+dtype: bool"
+APH,"Ticker
+APH    112.35
+dtype: float64","Ticker
+APH    108.86
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+APH    False
+dtype: bool"
+ACHR,"Ticker
+ACHR    13.92
+dtype: float64","Ticker
+ACHR    8.95
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+ACHR    False
+dtype: bool"
+INKT,"Ticker
+INKT    76.0
+dtype: float64","Ticker
+INKT    14.24
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+INKT    False
+dtype: bool"
+TIGR,"Ticker
+TIGR    13.55
+dtype: float64","Ticker
+TIGR    12.5
+Name: 2025-08-29 00:00:00, dtype: float64","Ticker
+TIGR    False
+dtype: bool"
